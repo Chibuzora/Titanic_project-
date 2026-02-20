@@ -21,6 +21,8 @@ df.to_csv(DATA_PROCESSED_PATH, index=False)
 
 #Calling the plot from data Loader
 df = load_clean_data()
+
+#Visualization of plots
 plot_survival_distribution(df)
 
 plot_class_survival(df)
